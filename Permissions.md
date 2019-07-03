@@ -1,4 +1,5 @@
-**/mails** - Requires _mails.use_\n
+**/mails** - Requires _mails.use_
+
 **/mails send** - Requires _mails.send_\n
 **/mails reload** - Requires _mails.admin_\n
 **/mails compose** - Requires _mails.compose_\n
