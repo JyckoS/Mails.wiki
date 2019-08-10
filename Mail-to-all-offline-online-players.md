@@ -4,7 +4,8 @@ For example:
 ```Java
 /mail send * Hey everyone thanks for joining the party!
 
-/mail compose * invitation Party 2019 Don't_Miss_it!```
+/mail compose * invitation Party 2019 Don't_Miss_it!
+```
 
 Required permission to send all:
 ```YAML
