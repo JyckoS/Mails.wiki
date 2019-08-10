@@ -3,12 +3,14 @@
 
 ### Permission to compose mails with layouts. Recommended to be enabled.
 **/mails send** - Requires _mails.send_
+To send all: _mails.send.all_
 
 ### Permission to reload config and all files. Recommended to be disabled for players.
 **/mails reload** - Requires _mails.admin_
 
 ### Permission to compose mails with layouts. Recommended to be disabled for players.
 **/mails compose** - Requires _mails.compose_
+To compose to all: _mails.compose.all_
 
 ### Permission to list available layouts. Recommended to be disabled for players.
 **/mails layouts** - Requires _mails.layouts_
